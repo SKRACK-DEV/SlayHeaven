@@ -2,6 +2,8 @@ using UnityEngine;
 using System.Collections.Generic;
 using UnityEngine.UI;
 using Yarn.Unity;
+using System;
+using System.Collections;
 
 public class ScenaController : MonoBehaviour
 {
@@ -10,6 +12,7 @@ public class ScenaController : MonoBehaviour
     [SerializeField] private Image slotLeft;
     [SerializeField] private Image slotCentre;
     [SerializeField] private Image slotRight;
+    
 
     private Dictionary<string, Image> slots;
     private Dictionary<string, Image> onStage = new Dictionary<string, Image>(); //potem mozna dodac animation / gif jakby bylo mrugarnie postaci
