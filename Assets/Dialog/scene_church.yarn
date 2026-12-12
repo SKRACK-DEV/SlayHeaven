@@ -4,7 +4,9 @@
 
 Two months ago.
 
+<<music church_scene1>>
 <<bg kosciol_retrospekcja>>
+
 
 The High Priest of Devotion: Father Ariel, I must say you have matched our expectations.
 The High Priest of Devotion: You did an excellent job during your seminaries and you have passed every single test with outstanding scores.
@@ -44,6 +46,7 @@ The High Priest of Devotion: You’re only going there for a few days.
 The High Priest of Devotion: Hurry, you don’t have much time left.
 
 <<hide ariel>>
+<<stopmusic>>
 
 <<jump scene_outside>>
 

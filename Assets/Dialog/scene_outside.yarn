@@ -9,6 +9,8 @@ The town he’s been sent to by the church.
 After an exhausting journey he finally saw a light contour of the town. 
 It grew on the horizon, getting bigger by the minute, symbolizing that the trip was about to end.
 
+<<music market>>
+
 <<bg town_day>>
 <<show ariel basic left>>
 
@@ -57,6 +59,8 @@ The situation in the city is way worse than he originally thought and he could f
 He felt as if the weight of the sin surrounding this place was trying to crush him. 
 He reached the church's doors at last.
 Without thinking Ariel pushed the door open, storming inside to catch a breath.
+
+<<stopmusic>>
 
 <<jump scene_faust>>
 ===
